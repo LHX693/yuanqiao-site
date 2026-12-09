@@ -4,7 +4,7 @@
   const TARGETS = {
     windows: { label: '下載 Windows 版', file: 'YuanQiao-windows-x64.exe', meta: 'Windows 10 / 11 · 64 位' },
     'mac-arm': { label: '下載 macOS 版（Apple 芯片）', file: 'YuanQiao-macos-arm64.dmg', meta: '支持 M1 及之後的 Mac，暫不提供 Intel Mac 版本' },
-    linux: { label: '下載 Linux 版（.deb）', file: 'YuanQiao-linux-x86_64.deb', meta: '其他發行版可在下方下載 AppImage' },
+    linux: { label: '下載 Linux 版（.deb）', file: 'YuanQiao-linux-x86_64.deb', meta: '適用於 Ubuntu / Debian 等發行版' },
   };
 
   function detect() {
