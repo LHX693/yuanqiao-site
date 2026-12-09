@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>遠橋 — 遠程協助，輸入識別碼就開始</title>
+<meta name="description" content="遠橋是一款開源的遠程控制軟件：輸入識別碼和臨時密碼即可遠程協助，支持 P2P 直連、端到端加密、文件傳輸，適用於 Windows、macOS 和 Linux。">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icon-512.png">
+<meta property="og:title" content="遠橋 — 遠程協助，輸入識別碼就開始">
+<meta property="og:description" content="開源遠程控制軟件，P2P 直連、端到端加密，每次連接都需對方同意。">
+<meta property="og:image" content="assets/icon-512.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">跳到主要內容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="./" aria-label="遠橋首頁">
+      <img src="assets/icon.svg" width="28" height="28" alt="">
+      <span>遠橋</span>
+    </a>
+    <nav aria-label="主導航">
+      <ul class="nav">
+        <li><a href="#download">下載</a></li>
+        <li><a href="#features">功能</a></li>
+        <li><a href="#security">安全</a></li>
+        <li><a href="#faq">常見問題</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <h1 id="hero-title">輸入識別碼，<br>遠程協助就開始。</h1>
+        <p class="lead">遠橋是一款開源的遠程控制軟件。把識別碼和臨時密碼告訴對方，或輸入對方的識別碼，就能看到並操作對方的電腦。能直連就直連，連不上自動中轉，全程端到端加密。</p>
+        <div class="cta">
+          <a id="primary-download" class="btn btn-primary" href="#download">
+            <span id="primary-label">免費下載</span>
+          </a>
+          <a class="btn btn-ghost" href="#download">其他平臺</a>
+        </div>
+        <p class="meta" id="primary-meta">版本 0.1.0 · 免費 · 開源</p>
+      </div>
+      <figure class="hero-shot">
+        <img src="assets/shot-main.webp" width="1280" height="800" alt="遠橋主界面：左側是本機識別碼和臨時密碼，右側輸入對方識別碼發起連接">
+      </figure>
+    </div>
+  </section>
+
+  <section id="download" class="section" aria-labelledby="dl-title">
+    <div class="wrap">
+      <h2 id="dl-title">下載遠橋</h2>
+      <p class="section-lead">當前版本 0.1.0。控制端和被控端用的是同一個軟件，兩台電腦都安裝即可。</p>
+      <ul class="dl-grid" role="list">
+        <li class="dl-card" data-os="windows">
+          <h3>Windows</h3>
+          <p>Windows 10 / 11，64 位</p>
+          <a class="btn btn-primary" href="https://github.com/LHX693/yuanqiao/releases/latest/download/YuanQiao-windows-x64.exe">下載 .exe</a>
+        </li>
+        <li class="dl-card" data-os="mac-arm">
+          <h3>macOS · Apple 芯片</h3>
+          <p>M1、M2、M3、M4 等機型</p>
+          <a class="btn btn-primary" href="https://github.com/LHX693/yuanqiao/releases/latest/download/YuanQiao-macos-arm64.dmg">下載 .dmg</a>
+        </li>
+        <li class="dl-card" data-os="mac-intel">
+          <h3>macOS · Intel</h3>
+          <p>2020 年及以前的大多數 Mac</p>
+          <a class="btn btn-primary" href="https://github.com/LHX693/yuanqiao/releases/latest/download/YuanQiao-macos-x64.dmg">下載 .dmg</a>
+        </li>
+        <li class="dl-card" data-os="linux">
+          <h3>Linux</h3>
+          <p>x86_64，Ubuntu / Debian 等</p>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="https://github.com/LHX693/yuanqiao/releases/latest/download/YuanQiao-linux-x86_64.deb">下載 .deb</a>
+            <a class="btn btn-ghost" href="https://github.com/LHX693/yuanqiao/releases/latest/download/YuanQiao-linux-x86_64.AppImage">AppImage</a>
+          </div>
+        </li>
+        <li class="dl-card dl-soon">
+          <h3>手機端</h3>
+          <p>Android、iOS</p>
+          <span class="soon">即將推出</span>
+        </li>
+      </ul>
+      <p class="dl-extra">
+        <a href="https://github.com/LHX693/yuanqiao/releases/latest/download/SHA256SUMS.txt">SHA256 校驗值</a>
+        <span aria-hidden="true">·</span>
+        <a href="https://github.com/LHX693/yuanqiao/releases">所有版本</a>
+        <span aria-hidden="true">·</span>
+        <a href="#faq-install">安裝遇到問題？</a>
+      </p>
+    </div>
+  </section>
+
+  <section id="features" class="section section-alt" aria-labelledby="feat-title">
+    <div class="wrap">
+      <h2 id="feat-title">簡單好用，也足夠可靠</h2>
+      <ul class="feat-grid" role="list">
+        <li>
+          <h3>識別碼 + 臨時密碼</h3>
+          <p>每台設備有固定的 9 位識別碼。臨時密碼可隨時刷新，用完即換。</p>
+        </li>
+        <li>
+          <h3>能直連就直連</h3>
+          <p>優先 P2P 直連，畫面不經過服務器，延遲更低；網絡不通時自動走中轉。</p>
+        </li>
+        <li>
+          <h3>端到端加密</h3>
+          <p>連接建立時協商會話密鑰，畫面、鍵鼠和文件全程加密，中轉服務器也看不到內容。</p>
+        </li>
+        <li>
+          <h3>對方確認，權限可選</h3>
+          <p>有人請求連接時，被控端會彈窗詢問，並可選擇是否允許鍵鼠、剪貼板、文件和聲音。</p>
+        </li>
+        <li>
+          <h3>文件傳輸與剪貼板</h3>
+          <p>在兩台電腦之間收發文件，複製的文字可以在兩邊直接粘貼。</p>
+        </li>
+        <li>
+          <h3>多平臺</h3>
+          <p>Windows、macOS 和 Linux 之間可以互相控制。</p>
+        </li>
+      </ul>
+      <figure class="session-shot">
+        <img src="assets/shot-session.webp" width="1280" height="800" loading="lazy" alt="遠程會話窗口：頂部工具欄顯示對方名稱、延遲和幀率，以及斷開按鈕">
+        <figcaption>遠程會話窗口：工具欄可以切換顯示器、傳文件，隨時一鍵斷開。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="security" class="section" aria-labelledby="sec-title">
+    <div class="wrap sec-inner">
+      <div>
+        <h2 id="sec-title">你的電腦，你說了算</h2>
+        <ul class="checks" role="list">
+          <li>每次連接都要你點「接受」，或使用你自己設定的無人值守密碼。</li>
+          <li>被控制時，屏幕上有明顯的「正在被控制」提示。</li>
+          <li>任何時候都可以一鍵斷開，連接立即結束。</li>
+          <li>源代碼公開，任何人都可以審查。</li>
+        </ul>
+      </div>
+      <aside class="warning" aria-labelledby="warn-title">
+        <h3 id="warn-title">謹防遠程協助詐騙</h3>
+        <p>不要把識別碼和密碼告訴陌生人。自稱客服、銀行、警方，要求你「開遠程」處理退款、貸款或賬戶異常的，幾乎都是詐騙。遇到可疑情況，立刻斷開連接。</p>
+      </aside>
+    </div>
+  </section>
+
+  <section id="faq" class="section section-alt" aria-labelledby="faq-title">
+    <div class="wrap narrow">
+      <h2 id="faq-title">常見問題</h2>
+      <div id="faq-install"></div>
+      <details>
+        <summary>Windows 提示「Windows 已保護你的電腦」怎麼辦？</summary>
+        <p>目前安裝包還沒有代碼簽名，SmartScreen 會攔截。點「其他信息」，再點「仍要運行」即可。</p>
+      </details>
+      <details>
+        <summary>macOS 提示「無法打開，因為無法驗證開發者」怎麼辦？</summary>
+        <p>目前 macOS 版還沒有 Apple 簽名和公證。任選一種方法：</p>
+        <ol>
+          <li>在「應用程序」裡找到遠橋，按住 Control 點擊（或右鍵），選「打開」，再點「打開」。</li>
+          <li>打開「系統設置 → 隱私與安全性」，在頁面下方找到遠橋的提示，點「仍要打開」。</li>
+        </ol>
+      </details>
+      <details>
+        <summary>macOS 上對方看不到畫面、無法控制？</summary>
+        <p>被控的 Mac 需要授予兩個權限：打開「系統設置 → 隱私與安全性」，在「屏幕錄製」和「輔助功能」裡都勾選遠橋，然後重新打開遠橋。</p>
+      </details>
+      <details>
+        <summary>Linux 怎麼安裝？</summary>
+        <p>Ubuntu / Debian 下載 .deb 後，在終端運行：</p>
+        <pre><code>sudo apt install ./YuanQiao-linux-x86_64.deb</code></pre>
+        <p>其他發行版可用 AppImage：<code>chmod +x YuanQiao-linux-x86_64.AppImage</code> 後直接運行。</p>
+      </details>
+      <details>
+        <summary>怎麼查看自己的識別碼和臨時密碼？</summary>
+        <p>打開遠橋，主界面「允許控制本機」一欄就是本機識別碼和臨時密碼。密碼默認隱藏，點眼睛圖標顯示，點刷新圖標換一個新密碼。</p>
+      </details>
+      <details>
+        <summary>需要註冊帳號嗎？</summary>
+        <p>不需要。輸入識別碼和密碼就能連接。登錄帳號只是為了在「設備列表」裡管理自己的設備。</p>
+      </details>
+      <details>
+        <summary>怎麼確認下載的文件沒被篡改？</summary>
+        <p>下載區提供 SHA256 校驗值。Windows 可用 <code>certutil -hashfile 文件名 SHA256</code>，macOS / Linux 可用 <code>shasum -a 256 文件名</code>，結果應與校驗值一致。</p>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p>遠橋基於開源項目 <a href="https://github.com/rustdesk/rustdesk">RustDesk</a> 修改，按 <a href="https://www.gnu.org/licenses/agpl-3.0.html">AGPL-3.0</a> 許可發佈。</p>
+    <p><a href="https://github.com/LHX693/yuanqiao">軟件源碼</a> <span aria-hidden="true">·</span> <a href="https://github.com/LHX693/yuanqiao-site">網站源碼</a></p>
+  </div>
+</footer>
+
+<script src="main.js" defer></script>
+</body>
+</html>
