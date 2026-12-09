@@ -3,8 +3,7 @@
   const BASE = 'https://github.com/LHX693/yuanqiao/releases/latest/download/';
   const TARGETS = {
     windows: { label: '下載 Windows 版', file: 'YuanQiao-windows-x64.exe', meta: 'Windows 10 / 11 · 64 位' },
-    'mac-arm': { label: '下載 macOS 版（Apple 芯片）', file: 'YuanQiao-macos-arm64.dmg', meta: 'Intel 芯片的 Mac 請在下方選擇 Intel 版' },
-    'mac-intel': { label: '下載 macOS 版（Intel）', file: 'YuanQiao-macos-x64.dmg', meta: 'macOS · Intel 芯片' },
+    'mac-arm': { label: '下載 macOS 版（Apple 芯片）', file: 'YuanQiao-macos-arm64.dmg', meta: '支持 M1 及之後的 Mac，暫不提供 Intel Mac 版本' },
     linux: { label: '下載 Linux 版（.deb）', file: 'YuanQiao-linux-x86_64.deb', meta: '其他發行版可在下方下載 AppImage' },
   };
 
@@ -30,6 +29,12 @@
   const p = detect();
   if (!p) return;
   p.then((os) => {
+    if (os === 'mac-intel') {
+      // No Intel build: say so instead of offering a download that will not run.
+      document.getElementById('primary-label').textContent = '查看下載選項';
+      document.getElementById('primary-meta').textContent = '你的 Mac 是 Intel 芯片：暫不提供 Intel Mac 版本';
+      return;
+    }
     const t = TARGETS[os];
     if (!t) return;
     const btn = document.getElementById('primary-download');

@@ -51,7 +51,7 @@
         <p class="meta" id="primary-meta">版本 0.1.0 · 免費 · 開源</p>
       </div>
       <figure class="hero-shot">
-        <img src="assets/shot-main.webp" width="1280" height="800" alt="遠橋主界面：左側是本機識別碼和臨時密碼，右側輸入對方識別碼發起連接">
+        <img src="assets/client-main.webp" width="798" height="598" alt="遠橋 0.1.0 主界面：左側「您的桌面」顯示本機 ID 和一次性密碼（截圖中已隱去），右側輸入遠端 ID 後點「連線」">
       </figure>
     </div>
   </section>
@@ -68,13 +68,8 @@
         </li>
         <li class="dl-card" data-os="mac-arm">
           <h3>macOS · Apple 芯片</h3>
-          <p>M1、M2、M3、M4 等機型</p>
+          <p>M1、M2、M3、M4 等機型。暫不提供 Intel Mac 版本。</p>
           <a class="btn btn-primary" href="https://github.com/LHX693/yuanqiao/releases/latest/download/YuanQiao-macos-arm64.dmg">下載 .dmg</a>
-        </li>
-        <li class="dl-card" data-os="mac-intel">
-          <h3>macOS · Intel</h3>
-          <p>2020 年及以前的大多數 Mac</p>
-          <a class="btn btn-primary" href="https://github.com/LHX693/yuanqiao/releases/latest/download/YuanQiao-macos-x64.dmg">下載 .dmg</a>
         </li>
         <li class="dl-card" data-os="linux">
           <h3>Linux</h3>
@@ -129,10 +124,6 @@
           <p>Windows、macOS 和 Linux 之間可以互相控制。</p>
         </li>
       </ul>
-      <figure class="session-shot">
-        <img src="assets/shot-session.webp" width="1280" height="800" loading="lazy" alt="遠程會話窗口：頂部工具欄顯示對方名稱、延遲和幀率，以及斷開按鈕">
-        <figcaption>遠程會話窗口：工具欄可以切換顯示器、傳文件，隨時一鍵斷開。</figcaption>
-      </figure>
     </div>
   </section>
 
@@ -175,6 +166,10 @@
         <p>被控的 Mac 需要授予兩個權限：打開「系統設置 → 隱私與安全性」，在「屏幕錄製」和「輔助功能」裡都勾選遠橋，然後重新打開遠橋。</p>
       </details>
       <details>
+        <summary>我的 Mac 是 Intel 芯片，能用嗎？</summary>
+        <p>暫不提供 Intel Mac 版本，目前 macOS 版只支持 Apple 芯片（M1 及之後）。可以在「關於本機」查看芯片類型。</p>
+      </details>
+      <details>
         <summary>Linux 怎麼安裝？</summary>
         <p>Ubuntu / Debian 下載 .deb 後，在終端運行：</p>
         <pre><code>sudo apt install ./YuanQiao-linux-x86_64.deb</code></pre>
@@ -182,7 +177,7 @@
       </details>
       <details>
         <summary>怎麼查看自己的識別碼和臨時密碼？</summary>
-        <p>打開遠橋，主界面「允許控制本機」一欄就是本機識別碼和臨時密碼。密碼默認隱藏，點眼睛圖標顯示，點刷新圖標換一個新密碼。</p>
+        <p>打開遠橋，主界面左側「您的桌面」一欄顯示本機 ID（識別碼）和一次性密碼。點密碼旁的刷新圖標可以換一個新密碼。</p>
       </details>
       <details>
         <summary>需要註冊帳號嗎？</summary>
